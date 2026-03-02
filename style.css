@@ -1,0 +1,56 @@
+/* Basic Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+/* Navbar styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: white;
+    position: sticky;
+    top: 0;
+}
+
+.search-bar {
+    width: 40%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+}
+
+/* Layout Container */
+.container { display: flex; }
+
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    padding: 20px;
+}
+
+/* The "Image Store" Grid */
+.video-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.video-card video {
+    width: 100%;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+/* "Clicking" effect */
+.video-card video:hover {
+    transform: scale(1.03);
+}
+
+.video-info h3 {
+    font-size: 1rem;
+    margin-top: 10px;
+}
